@@ -21,8 +21,10 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q MacroTrack_GitHub_Setup.zip
-          unzip -q MacroTrack_Android_Project.zip
+          unzip -oq MacroTrack_GitHub_Setup.zip
+          unzip -oq MacroTrack_Android_Project.zip
+
+      
 
       - name: Build APK
         working-directory: MacroTrack
